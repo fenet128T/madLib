@@ -10,10 +10,11 @@ emotion = input("Enter an emotion (e.g., amazed, frightened, joyful): ").lower()
 item = input("Name a magical object (e.g., wand, sword, crystal): ").lower()
 
 if creature == "dragon":
-    creature_action = f"The {creature} breathed {adjective2} fire that lit up the entire {place}!"
+    creature_action = "The dragon breathed bright " + adjective2 + " fire that sparkled in the air!"
 elif creature == "unicorn":
-    creature_action = f"The {creature} used its glowing horn to {verb} across the sky, leaving a trail of rainbows."
+    creature_action = "The unicorn used its glowing horn to " + verb + " across the " + place + "."
 elif creature == "fairy":
-    creature_action = f"The {creature} fluttered around, sprinkling {adjective2} dust everywhere."
+    creature_action = "The fairy fluttered around, spreading " + adjective2 + " dust everywhere!"
 else:
-    creature_action = f"The mysterious {creature} decided to {verb} through the {place}, spreading magic along the way."
+    creature_action = "The " + creature + " decided to " + verb + " around the " + place + ", spreading magic!"
+
