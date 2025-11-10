@@ -1,13 +1,14 @@
 print("Welcome to the Magical Forest Adventure Mad Libs! 🌲🦄")
-print("Let's create your own enchanted story!")
+print("Let's make a magical story together!\n")
 
 adjective1 = input("Enter an adjective: ")
 adjective2 = input("Enter another adjective: ")
-creature = input("Name a mythical creature (e.g., dragon, unicorn, fairy): ").lower()
-place = input("Enter a magical place (e.g., castle, cave, meadow): ")
-verb = input("Enter a verb (e.g., fly, dance, explore): ").lower()
-emotion = input("Enter an emotion (e.g., amazed, frightened, joyful): ").lower()
-item = input("Name a magical object (e.g., wand, sword, crystal): ").lower()
+creature = input("Name a creature (like dragon, unicorn, or fairy): ").lower()
+place = input("Enter a place (like forest, castle, or cave): ")
+verb = input("Enter a verb (like fly, run, or dance): ").lower()
+emotion = input("Enter an emotion (like happy, scared, or amazed): ").lower()
+item = input("Name a magical object (like wand, sword, or crystal): ")
+
 
 if creature == "dragon":
     creature_action = "The dragon breathed bright " + adjective2 + " fire that sparkled in the air!"
