@@ -18,3 +18,13 @@ elif creature == "fairy":
 else:
     creature_action = "The " + creature + " decided to " + verb + " around the " + place + ", spreading magic!"
 
+
+story = "One " + adjective1 + " morning, I walked into a " + place + ".\n"
+story += "Suddenly, I saw a " + creature + " holding a shiny " + item + ".\n"
+story += creature_action + "\n"
+story += "I felt so " + emotion + " after seeing that magical sight.\n"
+story += "It was the most " + adjective2 + " day ever!"
+
+print("\n--- Your Magical Story ---")
+print(story)
+print("\nThanks for playing! 🌟")
